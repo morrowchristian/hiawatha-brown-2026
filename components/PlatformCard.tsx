@@ -21,7 +21,7 @@ export default function PlatformCard() {
           <div className="card-divider my-2.5 mx-1" />
 
           <p className="card-head mx-4">
-            Hiawatha Brown's platform is focused on{" "}
+            Councilwoman Brown's priorities are focused on{" "}
             <span className="text-[var(--primary-pink)] font-bold">
               stronger neighborhoods, responsible growth, and transparent leadership.
             </span>{" "}

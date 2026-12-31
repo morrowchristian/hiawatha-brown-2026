@@ -68,3 +68,7 @@ they are not committed to the repo.
 ## Contributing
 
 This is a private campaign project. Contact the campaign for access.
+
+## Council site conversion (in progress)
+
+Campaign version archived on branch `archive/campaign-2026` at c300ecb. This branch converts the site to a City Council member site. TODO info needed from Hiawatha: official title form, term dates, constituent contact details, meeting schedule/office hours, committee assignments, footer wording, domain decision, photos.

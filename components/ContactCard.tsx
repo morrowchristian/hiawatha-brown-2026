@@ -5,13 +5,13 @@ import { Mail, Phone, MapPin } from "lucide-react";
 
 export default function ContactCard() {
   return (
-    <div className="card w-full text-left h-full">
+    <div id="contact" className="card w-full text-left h-full">
       <div className="p-4 sm:p-5 flex flex-col h-full">
         {/* Header */}
         <div className="pb-3">
           <div className="card-header mx-2 flex items-center gap-3">
             <p className="card-title tracking-widest">
-              Contact Us
+              Contact Your Councilwoman
             </p>
           </div>
 
@@ -38,7 +38,7 @@ export default function ContactCard() {
         <div className="mt-auto pt-4">
           <div className="card-divider mx-2" />
           <p className="text-xs text-white/70 text-center mt-4 leading-relaxed">
-            PAID FOR BY THE COMMITTEE TO ELECT HIAWATHA BROWN
+            TODO: confirm footer wording with Hiawatha — personal site vs. official city page, and whether contact details above stay or move to city email/phone.
           </p>
         </div>
       </div>

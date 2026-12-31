@@ -21,7 +21,7 @@ export default function Hero() {
           <div className="hero-image-container">
             <img
               src="/candidate.jpg"
-              alt="Hiawatha Brown putting up yard signs!"
+              alt="Hiawatha Brown"
               className="w-full h-auto block rounded-2xl"
             />
           </div>
@@ -37,9 +37,9 @@ export default function Hero() {
               {/* Quote Body */}
               <div className="card-body space-y-2 relative z-10 mx-4 my-4 ">
                 <p className="leading-snug text-sm">
-                  I'm running for {" "}
-                  <span className="text-pop font-bold uppercase nowrap">District 1 City Council</span>{" "}
-                  because this election isn't about the Left or the Right—it's about us, the people who proudly call Cleveland home. 
+                  I serve{" "}
+                  <span className="text-pop font-bold uppercase nowrap">District 1</span>{" "}
+                  on Cleveland City Council because this work isn't about the Left or the Right—it's about us, the people who proudly call Cleveland home. 
                   It's about finding ways to support one another instead of tearing each other apart. Because when we work together, we are...
                 </p>
 
