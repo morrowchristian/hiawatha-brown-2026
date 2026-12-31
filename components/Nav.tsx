@@ -66,17 +66,15 @@ export default function Nav() {
           <div className="flex items-center gap-3">
 
             <a
-              href="https://forms.gle/8KoEqMkJiu1fZESn8"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#contact"
               className="inline-flex items-center gap-2 rounded-full bg-[var(--primary-pink)] hover:bg-[#d12e5c] px-[clamp(0.5rem,1.5vw,1rem)] py-[clamp(0.25rem,1.0vw,0.575rem)] text-[clamp(0.75rem,2vw,1rem)] font-semibold text-white transition-colors duration-200"
             >
               <Heart className="h-5 w-5 hidden [@media(min-width:950px)]:block" />
               <span className="hidden [@media(min-width:950px)]:inline">
-                Request Yard Sign • Donate • Volunteer
+                Contact Your Councilwoman
               </span>
               <span className="[@media(min-width:950px)]:hidden">
-                Sign Up
+                Contact
               </span>
             </a>
 
